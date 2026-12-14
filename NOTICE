@@ -15,3 +15,6 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 Third-party product names and projects referenced by this skill
 remain the property of their respective owners and are not bundled here.
+
+ms-swift (ModelScope Swift) is licensed under Apache-2.0 by its authors.
+This repository does not include ms-swift source code.
