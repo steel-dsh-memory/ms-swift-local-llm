@@ -5,6 +5,10 @@ Works with: Doubao, Doubao Work (work-task mode), DeepSeek Harness
 
 A DeepSeek Harness (DSH) skill for running ms-swift (ModelScope Swift) locally: environment checks, installation, inference, fine-tuning, quantization, deployment, evaluation, and troubleshooting on Linux and Windows single-machine setups.
 
+## Disclaimer
+
+This project is an unofficial third-party extension. It is not affiliated with, sponsored, certified, or endorsed by ByteDance, Doubao, or Doubao Work. The names "Doubao", "Doubao Work", and related marks are the property of their respective owners. This project describes technical compatibility only, subject to compliance with applicable service terms and laws.
+
 ## Compatibility
 
 - DeepSeek Harness (DSH): install this directory as a native skill (see Installation).
@@ -69,6 +73,8 @@ ms-swift, ModelScope, Qwen, DeepSeek, GLM, vLLM, SGLang and other third-party na
 ## 中文补充
 
 兼容平台：豆包（Doubao）、豆包工作（Doubao Work）的工作任务模式、DeepSeek Harness（DSH）。DSH 按原生技能安装；豆包与豆包工作的工作任务模式先解压，再以技能文件夹导入（SKILL.md + scripts/ + references/）。
+
+免责声明：本项目是第三方非官方扩展，与字节跳动、豆包或豆包工作不存在隶属、赞助、认证或背书关系；“豆包”“豆包工作” 及相关标识归各自权利人所有。本项目仅在遵守相关服务协议和适用法律的前提下，说明技术兼容性。
 
 DSH 技能 `ms-swift-local-llm`，用于在 Linux / Windows 单机上使用 ms-swift（ModelScope Swift）完成本地大模型部署、推理、微调、量化、导出、评测与故障排查。
 
